@@ -1,4 +1,6 @@
-Welkom, deze pagina omschrijft wat je met de applicatie schoolagenda kan doen.
+Welkom, deze pagina omschrijft wat je met de applicatie lessenrooster kan doen. 
+
+Een lessenrooster is een agenda waarin staat welke lessen je hebt en waneer je ze hebt. Ook kan je terugvinden welke taken je hebt en tegen wanneer je ze moet afmaken. Je kan ook testen terugvinden waardoor je deze app kan gebruiken om te plannen.
 
 -De website heeft 2 gebruikers nl. administrator en gebruiker.
 
