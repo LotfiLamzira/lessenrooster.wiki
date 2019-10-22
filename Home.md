@@ -10,6 +10,6 @@ Welkom, deze pagina omschrijft wat je met de applicatie schoolagenda kan doen.
 
 -De uren en dagen worden duidelijk weergegeven.
 
--Deze applicatie kan je vergelijken met de schoolagenda die je terugvind op smartschool.
+-Deze applicatie kan je vergelijken met de schoolagenda die je terugvindt op smartschool.
 
 
