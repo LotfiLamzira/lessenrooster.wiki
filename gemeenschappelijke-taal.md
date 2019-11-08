@@ -1,4 +1,4 @@
-# Consepten
+# Concepten
 * Lessenrooster: een weekindeling van een leerling waarop hij al zijn vakken kan terugvinden en kan zien wanneer hij deze heeft.
 * Leerling: iemand die naar school gaat.
 * Leraar: degen die de leerlingen iets probeert bij te leren.
