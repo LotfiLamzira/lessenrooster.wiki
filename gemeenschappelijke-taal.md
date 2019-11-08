@@ -1,7 +1,7 @@
 # Concepten
 * Lessenrooster: een weekindeling van een leerling waarop hij al zijn vakken kan terugvinden en kan zien wanneer hij deze heeft.
 * Leerling: iemand die naar school gaat.
-* Leraar: degen die de leerlingen iets probeert bij te leren.
+* Leraar: degene die de leerlingen iets probeert bij te leren.
 * Vakken: verschillende leergebieden die uit elkaar worden gehouden.
 * Lesuur: 50 min die een blokje innemen in het lessenrooster. aan deze lesuren wordt steeds een vak toegewezen.
 * Lesonderwerpen: een titel die de leerkracht geeft aan een lesuur.
