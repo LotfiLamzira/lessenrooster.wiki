@@ -1,1 +1,1 @@
-![](http://bin14.piustien.net/kerstexamen/lessenrooster.diagram.jpg)
+![](![](http://bin14.piustien.net/kerstexamen/lessenrooster.diagram.jpg))
