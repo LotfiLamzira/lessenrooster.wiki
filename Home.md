@@ -5,7 +5,7 @@ Een lessenrooster is een agenda waarin staat welke lessen je hebt en wanneer je 
 * De website heeft 2 gebruikers nl. administrator en gebruiker.
 * De gebruiker kan zijn lessenrooster raadplegen en zien waar en welke les hij heeft.
 * De administrator kan hier lesonderwerpen invullen en eventueel taken of testen opgeven.
-* De gebruiker kan hier notities aan toevoegen en kan hierin ook plannen.
+* De gebruiker kan dit gebruiken om te plannen.
 * De uren en dagen worden duidelijk weergegeven.
 * Deze applicatie wordt enkel gebruikt voor schoolgerelateerde dingen.
 * Deze applicatie kan je vergelijken met de schoolagenda die je terugvindt op smartschool.
