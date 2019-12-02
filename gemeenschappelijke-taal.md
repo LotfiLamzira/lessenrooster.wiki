@@ -19,6 +19,7 @@
 * De leraar geeft een taak, test of lesonderwerp in.
 * De leerling kijkt welke les hij heeft.
 * Het lessenrooster wordt geopend.
+* De leraar verwijdert een taak/test.
 
 # States
 * De leerling heeft les.
