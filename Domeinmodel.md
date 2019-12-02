@@ -1,1 +1,1 @@
-![](http://bin14.piustien.net/kerstexamen/lessenrooster.Domeinmodel.jpg)
+![](http://bin14.piustien.net/kerstexamen/klassediagramlessenrooster.jpg)
