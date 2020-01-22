@@ -1,1 +1,0 @@
-Dit is het template dat we hebben gekozen voor ons project: https://www.w3schools.com/w3css/tryw3css_templates_portfolio.htm 
