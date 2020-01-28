@@ -1,1 +1,0 @@
-![](bin14.piustien.net/kerstexamen/Homepage.jpg)
